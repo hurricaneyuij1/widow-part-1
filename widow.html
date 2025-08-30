@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>my wedsite</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+
+
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" herf="#">home</a>
+            <a herf="#">gallery</a>
+            <a herf="#">about us </a>
+        </div>
+        <section>
+            <img class="myslides" src="cats .jpeg" style="hight:50px"></img>
+            <img class="myslides" src="cat2.jpeg" style="hight:50px"></img>
+            <img class="myslides" src="ginger.jpeg" style="hight:50px"></img>
+
+            <script>
+
+                // Automatic Slideshow - change image every 3 seconds
+                
+                var myIndex = 0;
+                
+                carousel();
+                
+                function carousel() {
+                
+                var i;
+                
+                var x = document.getElementsByClassName("mySlides");
+                
+                for (i = 0; i < x.length; i++) {
+                
+                x[i].style.display = "none"; // hide all images
+                
+                }
+                
+                myIndex++;
+                
+                if (myIndex > x.length) { myIndex = 1 } // reset back to first image
+                
+                x[myIndex-1].style.display = "block"; // show the current image
+                
+                setTimeout(carousel, 3000); // call again after 3 seconds
+                
+                }
+                
+                </script>
+        </section>
+    </body>
+</html>
